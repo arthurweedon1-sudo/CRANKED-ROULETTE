@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://h7cffhpuddsb"]
+
+[sub_resource type="Environment" id="Environment_k41lo"]
+background_mode = 3
+adjustment_enabled = true
+
+[node name="Node" type="WorldEnvironment" unique_id=1926071058]
+environment = SubResource("Environment_k41lo")

@@ -1,0 +1,141 @@
+[gd_scene format=3 uid="uid://dmhpd4km2ymxt"]
+
+[ext_resource type="Script" uid="uid://ixvpc1xi2kib" path="res://scripts/credits.gd" id="1_2ckv8"]
+[ext_resource type="Texture2D" uid="uid://dnw7tw0bbwbhj" path="res://assets/bg.png" id="2_0ctdu"]
+[ext_resource type="FontFile" uid="uid://byqjnoi7wvlju" path="res://assets/PixeloidSans-Bold.ttf" id="3_2fbfq"]
+[ext_resource type="FontFile" uid="uid://ca1tpogrv5ts4" path="res://assets/PixeloidSans.ttf" id="4_8gwij"]
+
+[sub_resource type="FontVariation" id="FontVariation_y6sft"]
+base_font = ExtResource("3_2fbfq")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2fbfq"]
+bg_color = Color(0.071012296, 0.31959373, 0, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8gwij"]
+bg_color = Color(0.014213201, 0.12817469, 6.016344e-09, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mah5v"]
+bg_color = Color(0, 0.19606715, 0, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="FontVariation" id="FontVariation_ajxib"]
+base_font = ExtResource("3_2fbfq")
+
+[sub_resource type="FontVariation" id="FontVariation_k41lo"]
+base_font = ExtResource("4_8gwij")
+
+[sub_resource type="FontVariation" id="FontVariation_ungyi"]
+base_font = ExtResource("4_8gwij")
+
+[sub_resource type="FontVariation" id="FontVariation_tu8j1"]
+base_font = ExtResource("4_8gwij")
+
+[node name="Control" type="Control" unique_id=382879941]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2ckv8")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=152118273]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("2_0ctdu")
+
+[node name="Button" type="Button" parent="." unique_id=1119539038]
+layout_mode = 0
+offset_right = 248.0
+offset_bottom = 68.0
+theme_override_fonts/font = SubResource("FontVariation_y6sft")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_2fbfq")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_8gwij")
+theme_override_styles/hover = SubResource("StyleBoxFlat_mah5v")
+text = "EXIT TO MAIN MENU"
+
+[node name="Label" type="Label" parent="." unique_id=923577568]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -52.0
+offset_right = 52.0
+offset_bottom = 68.0
+grow_horizontal = 2
+theme_override_fonts/font = SubResource("FontVariation_ajxib")
+theme_override_font_sizes/font_size = 64
+text = "CREDITS
+"
+
+[node name="Label2" type="Label" parent="." unique_id=1511315974]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 145.0
+offset_right = 804.0
+offset_bottom = 501.0
+theme_override_colors/font_color = Color(0.012617188, 0.012617188, 0.012617188, 1)
+theme_override_colors/font_outline_color = Color(18.892157, 18.892157, 18.892157, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = SubResource("FontVariation_k41lo")
+theme_override_font_sizes/font_size = 32
+text = "Thanks to:
+Code   -> Arthur Weedon
+Music -> Arthur Weedon
+SFX     -> Arthur Weedon
+Art      -> Arthur Weedon
+                Rohan Launer (shop keeper)
+Font is Pixeloid (free use)"
+
+[node name="HSlider" type="HSlider" parent="." unique_id=1047476911]
+layout_mode = 0
+offset_left = 111.0
+offset_top = 515.0
+offset_right = 426.0
+offset_bottom = 547.0
+max_value = 11.0
+
+[node name="Label" type="Label" parent="HSlider" unique_id=704952583]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -66.0
+offset_top = -12.0
+offset_right = 66.0
+offset_bottom = 11.0
+grow_horizontal = 2
+theme_override_fonts/font = SubResource("FontVariation_ungyi")
+text = "Thank you meter"
+
+[node name="Label2" type="Label" parent="HSlider" unique_id=1146312673]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -6.5
+offset_top = -10.0
+offset_right = 6.5
+offset_bottom = 13.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = SubResource("FontVariation_tu8j1")
+text = "0"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="value_changed" from="HSlider" to="." method="_on_thank_you_meter_value_changed"]

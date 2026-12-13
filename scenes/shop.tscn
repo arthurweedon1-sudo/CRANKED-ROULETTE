@@ -1,0 +1,473 @@
+[gd_scene format=3 uid="uid://32kqro8tffhy"]
+
+[ext_resource type="Script" uid="uid://3epsdphtrxx2" path="res://scripts/shop.gd" id="1_ajxib"]
+[ext_resource type="Texture2D" uid="uid://bfqswwmwdl23x" path="res://assets/shop.png" id="1_lx5au"]
+[ext_resource type="Texture2D" uid="uid://cmxls02mfandt" path="res://assets/energy_drink.png" id="2_xfvoa"]
+[ext_resource type="Texture2D" uid="uid://blrq1kfmy3ii1" path="res://assets/luck potion.png" id="4_y6sft"]
+[ext_resource type="Texture2D" uid="uid://b1bb0fpp7nrav" path="res://assets/money_potion.png" id="5_m4ofw"]
+[ext_resource type="FontFile" uid="uid://byqjnoi7wvlju" path="res://assets/PixeloidSans-Bold.ttf" id="6_heatd"]
+[ext_resource type="FontFile" uid="uid://ca1tpogrv5ts4" path="res://assets/PixeloidSans.ttf" id="7_1v8qu"]
+
+[sub_resource type="FontVariation" id="FontVariation_k41lo"]
+base_font = ExtResource("6_heatd")
+
+[sub_resource type="FontVariation" id="FontVariation_am0fo"]
+base_font = ExtResource("7_1v8qu")
+
+[sub_resource type="FontVariation" id="FontVariation_0usb0"]
+base_font = ExtResource("7_1v8qu")
+
+[sub_resource type="FontVariation" id="FontVariation_ungyi"]
+base_font = ExtResource("7_1v8qu")
+
+[sub_resource type="FontVariation" id="FontVariation_tu8j1"]
+base_font = ExtResource("7_1v8qu")
+
+[sub_resource type="FontVariation" id="FontVariation_pfd1l"]
+base_font = ExtResource("6_heatd")
+
+[sub_resource type="FontVariation" id="FontVariation_5vhui"]
+base_font = ExtResource("6_heatd")
+
+[node name="Control" type="Control" unique_id=1814341174]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ajxib")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=671033128]
+layout_mode = 0
+offset_right = 1148.4445
+offset_bottom = 646.0
+texture = ExtResource("1_lx5au")
+
+[node name="energy drink" type="Button" parent="." unique_id=1463372225]
+layout_mode = 0
+offset_left = 50.0
+offset_top = 43.0
+offset_right = 136.0
+offset_bottom = 165.0
+
+[node name="TextureRect" type="TextureRect" parent="energy drink" unique_id=655330661]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 12.0
+offset_top = 1.0
+offset_right = -14.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_xfvoa")
+expand_mode = 1
+
+[node name="luck potion" type="Button" parent="." unique_id=282306456]
+layout_mode = 0
+offset_left = 172.0
+offset_top = 43.0
+offset_right = 258.0
+offset_bottom = 165.0
+
+[node name="TextureRect" type="TextureRect" parent="luck potion" unique_id=587333798]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 17.0
+offset_top = 1.0
+offset_right = -9.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_y6sft")
+expand_mode = 1
+
+[node name="money potion" type="Button" parent="." unique_id=147923361]
+layout_mode = 0
+offset_left = 294.0
+offset_top = 43.0
+offset_right = 380.0
+offset_bottom = 165.0
+
+[node name="TextureRect" type="TextureRect" parent="money potion" unique_id=529896596]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 17.0
+offset_top = 1.0
+offset_right = -9.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_m4ofw")
+expand_mode = 1
+
+[node name="energy drink info" type="ColorRect" parent="." unique_id=684807549]
+visible = false
+layout_mode = 0
+offset_left = 33.0
+offset_top = 187.0
+offset_right = 642.0
+offset_bottom = 631.0
+color = Color(1, 1, 1, 0)
+
+[node name="Label" type="Label" parent="energy drink info" unique_id=1246910532]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -144.0
+offset_top = 15.0
+offset_right = 144.0
+offset_bottom = 55.0
+grow_horizontal = 2
+theme_override_fonts/font = SubResource("FontVariation_k41lo")
+theme_override_font_sizes/font_size = 32
+text = "ENERGY DRINK"
+
+[node name="Label2" type="Label" parent="energy drink info" unique_id=931026281]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -193.5
+offset_top = -143.0
+offset_right = 193.5
+offset_bottom = -120.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = SubResource("FontVariation_am0fo")
+text = "Boost animation speed for 5 minutes (time stacks)"
+
+[node name="Label3" type="Label" parent="energy drink info" unique_id=1837213829]
+layout_mode = 0
+offset_left = 284.0
+offset_top = 120.0
+offset_right = 324.0
+offset_bottom = 150.0
+theme_override_fonts/font = SubResource("FontVariation_0usb0")
+theme_override_font_sizes/font_size = 24
+text = "£5"
+
+[node name="energy drink quantity" type="HSlider" parent="energy drink info" unique_id=139556549]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -199.5
+offset_top = -8.0
+offset_right = 217.5
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+min_value = 1.0
+max_value = 11.0
+value = 1.0
+
+[node name="Label" type="Label" parent="energy drink info/energy drink quantity" unique_id=1616914233]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = -22.0
+offset_right = 20.0
+offset_bottom = 1.0
+grow_horizontal = 2
+theme_override_fonts/font = SubResource("FontVariation_ungyi")
+text = "Quantity"
+
+[node name="Label2" type="Label" parent="energy drink info/energy drink quantity" unique_id=285916215]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = 3.0
+offset_right = 5.0
+offset_bottom = 18.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = SubResource("FontVariation_tu8j1")
+text = "1"
+
+[node name="buy energy drink" type="Button" parent="energy drink info" unique_id=1171929811]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.53000003
+anchor_top = 0.549
+anchor_right = 0.53000003
+anchor_bottom = 0.549
+offset_left = -81.77002
+offset_top = 92.24399
+offset_right = 60.22998
+offset_bottom = 134.24399
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = SubResource("FontVariation_pfd1l")
+text = "BUY: £5"
+
+[node name="luck potion info2" type="ColorRect" parent="." unique_id=935815573]
+visible = false
+layout_mode = 0
+offset_left = 33.0
+offset_top = 187.0
+offset_right = 642.0
+offset_bottom = 631.0
+color = Color(1, 1, 1, 0)
+
+[node name="Label" type="Label" parent="luck potion info2" unique_id=1630109072]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -144.0
+offset_top = 15.0
+offset_right = 144.0
+offset_bottom = 55.0
+grow_horizontal = 2
+theme_override_fonts/font = SubResource("FontVariation_k41lo")
+theme_override_font_sizes/font_size = 32
+text = "LUCK POTION"
+
+[node name="Label2" type="Label" parent="luck potion info2" unique_id=67596321]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -193.5
+offset_top = -143.0
+offset_right = 193.5
+offset_bottom = -120.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = SubResource("FontVariation_am0fo")
+text = "Boost your luck for 5 minutes (time stacks)"
+
+[node name="Label3" type="Label" parent="luck potion info2" unique_id=537219607]
+layout_mode = 0
+offset_left = 284.0
+offset_top = 120.0
+offset_right = 324.0
+offset_bottom = 150.0
+theme_override_fonts/font = SubResource("FontVariation_0usb0")
+theme_override_font_sizes/font_size = 24
+text = "£10"
+
+[node name="HSlider" type="HSlider" parent="luck potion info2" unique_id=1521362343]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -199.5
+offset_top = -8.0
+offset_right = 217.5
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+min_value = 1.0
+max_value = 11.0
+value = 1.0
+
+[node name="Label" type="Label" parent="luck potion info2/HSlider" unique_id=709413625]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = -22.0
+offset_right = 20.0
+offset_bottom = 1.0
+grow_horizontal = 2
+theme_override_fonts/font = SubResource("FontVariation_ungyi")
+text = "Quantity"
+
+[node name="Label2" type="Label" parent="luck potion info2/HSlider" unique_id=934960001]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = 3.0
+offset_right = 5.0
+offset_bottom = 18.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = SubResource("FontVariation_tu8j1")
+text = "1"
+
+[node name="Button" type="Button" parent="luck potion info2" unique_id=297304150]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.53000003
+anchor_top = 0.549
+anchor_right = 0.53000003
+anchor_bottom = 0.549
+offset_left = -81.77002
+offset_top = 92.24399
+offset_right = 60.22998
+offset_bottom = 134.24399
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = SubResource("FontVariation_pfd1l")
+text = "BUY: £10"
+
+[node name="luck potion info3" type="ColorRect" parent="." unique_id=1384315845]
+layout_mode = 0
+offset_left = 33.0
+offset_top = 187.0
+offset_right = 642.0
+offset_bottom = 631.0
+color = Color(1, 1, 1, 0)
+
+[node name="Label" type="Label" parent="luck potion info3" unique_id=351057248]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -144.0
+offset_top = 15.0
+offset_right = 144.0
+offset_bottom = 55.0
+grow_horizontal = 2
+theme_override_fonts/font = SubResource("FontVariation_k41lo")
+theme_override_font_sizes/font_size = 32
+text = "MONEY POTION"
+
+[node name="Label2" type="Label" parent="luck potion info3" unique_id=2045658470]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -193.5
+offset_top = -143.0
+offset_right = 193.5
+offset_bottom = -120.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = SubResource("FontVariation_am0fo")
+text = "Boost your profits for 5 minutes (time stacks)"
+
+[node name="Label3" type="Label" parent="luck potion info3" unique_id=1476616418]
+layout_mode = 0
+offset_left = 284.0
+offset_top = 120.0
+offset_right = 324.0
+offset_bottom = 150.0
+theme_override_fonts/font = SubResource("FontVariation_0usb0")
+theme_override_font_sizes/font_size = 24
+text = "£11"
+
+[node name="HSlider" type="HSlider" parent="luck potion info3" unique_id=1449053617]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -199.5
+offset_top = -8.0
+offset_right = 217.5
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+min_value = 1.0
+max_value = 11.0
+value = 1.0
+
+[node name="Label" type="Label" parent="luck potion info3/HSlider" unique_id=1269455496]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = -22.0
+offset_right = 20.0
+offset_bottom = 1.0
+grow_horizontal = 2
+theme_override_fonts/font = SubResource("FontVariation_ungyi")
+text = "Quantity"
+
+[node name="Label2" type="Label" parent="luck potion info3/HSlider" unique_id=1620377759]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = 3.0
+offset_right = 5.0
+offset_bottom = 18.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = SubResource("FontVariation_tu8j1")
+text = "1"
+
+[node name="Button" type="Button" parent="luck potion info3" unique_id=308803595]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.53000003
+anchor_top = 0.549
+anchor_right = 0.53000003
+anchor_bottom = 0.549
+offset_left = -81.77002
+offset_top = 92.24399
+offset_right = 60.22998
+offset_bottom = 134.24399
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = SubResource("FontVariation_pfd1l")
+text = "BUY: £11"
+
+[node name="not_enough" type="Label" parent="." unique_id=1958726096]
+layout_mode = 0
+offset_left = 425.0
+offset_top = 571.0
+offset_right = 837.0
+offset_bottom = 620.0
+theme_override_colors/font_color = Color(11.215399, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0.29411766, 0, 0, 0.56078434)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 9
+theme_override_constants/shadow_outline_size = 3
+theme_override_font_sizes/font_size = 35
+text = "NOT ENOUGH BALANCE!"
+
+[node name="Button" type="Button" parent="." unique_id=1542913734]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+theme_override_fonts/font = SubResource("FontVariation_5vhui")
+theme_override_font_sizes/font_size = 28
+text = "BACK"
+
+[connection signal="pressed" from="energy drink" to="." method="_on_energy_drink_pressed"]
+[connection signal="pressed" from="luck potion" to="." method="_on_luck_potion_pressed"]
+[connection signal="pressed" from="money potion" to="." method="_on_money_potion_pressed"]
+[connection signal="value_changed" from="energy drink info/energy drink quantity" to="." method="_on_energy_drink_quantity_value_changed"]
+[connection signal="pressed" from="energy drink info/buy energy drink" to="." method="_on_buy_energy_drink_pressed"]
+[connection signal="value_changed" from="luck potion info2/HSlider" to="." method="_on_luck_potion_value_changed"]
+[connection signal="pressed" from="luck potion info2/Button" to="." method="_on_buy_luck_potion_pressed"]
+[connection signal="value_changed" from="luck potion info3/HSlider" to="." method="_on_moneypotion_quantity_value_changed"]
+[connection signal="pressed" from="luck potion info3/Button" to="." method="_on_buy_money_potion_pressed"]
+[connection signal="pressed" from="Button" to="." method="_on_back_pressed"]

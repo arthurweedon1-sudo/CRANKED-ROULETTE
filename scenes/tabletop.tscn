@@ -1,0 +1,401 @@
+[gd_scene format=3 uid="uid://c7ri2conu6cwf"]
+
+[ext_resource type="Script" uid="uid://drmetbpg031l8" path="res://scripts/tabletop.gd" id="1_75rrl"]
+[ext_resource type="PackedScene" uid="uid://h1nqnks3822l" path="res://scenes/wheel.tscn" id="2_75rrl"]
+[ext_resource type="Texture2D" uid="uid://dnw7tw0bbwbhj" path="res://assets/bg.png" id="2_osl0y"]
+[ext_resource type="AudioStream" uid="uid://c2u2mum7phlmi" path="res://assets/click.wav" id="4_osl0y"]
+[ext_resource type="FontFile" uid="uid://byqjnoi7wvlju" path="res://assets/PixeloidSans-Bold.ttf" id="4_sigmb"]
+[ext_resource type="Texture2D" uid="uid://2nc3715svqis" path="res://assets/switch2.png" id="5_rbcxj"]
+[ext_resource type="FontFile" uid="uid://ca1tpogrv5ts4" path="res://assets/PixeloidSans.ttf" id="6_07fvr"]
+[ext_resource type="Texture2D" uid="uid://bo7itjuwol50h" path="res://assets/switch1.png" id="6_ias0g"]
+[ext_resource type="PackedScene" uid="uid://da53owbnk57f6" path="res://scenes/results.tscn" id="7_ias0g"]
+
+[sub_resource type="FontVariation" id="FontVariation_k28jf"]
+base_font = ExtResource("4_sigmb")
+
+[sub_resource type="FontVariation" id="FontVariation_4u2bv"]
+
+[sub_resource type="FontVariation" id="FontVariation_o3id3"]
+base_font = ExtResource("6_07fvr")
+
+[sub_resource type="FontVariation" id="FontVariation_4l2rw"]
+base_font = ExtResource("6_07fvr")
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_ias0g"]
+diffuse_texture = ExtResource("5_rbcxj")
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_rbcxj"]
+diffuse_texture = ExtResource("6_ias0g")
+
+[sub_resource type="FontVariation" id="FontVariation_ungyi"]
+base_font = ExtResource("6_07fvr")
+
+[sub_resource type="FontVariation" id="FontVariation_tu8j1"]
+base_font = ExtResource("6_07fvr")
+
+[sub_resource type="FontVariation" id="FontVariation_pfd1l"]
+base_font = ExtResource("6_07fvr")
+
+[sub_resource type="FontVariation" id="FontVariation_am0fo"]
+base_font = ExtResource("6_07fvr")
+
+[sub_resource type="FontVariation" id="FontVariation_k41lo"]
+base_font = ExtResource("6_07fvr")
+
+[sub_resource type="FontVariation" id="FontVariation_lyp21"]
+base_font = ExtResource("4_sigmb")
+
+[node name="Node2D" type="Node2D" unique_id=598806999]
+script = ExtResource("1_75rrl")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1286718588]
+offset_right = 1150.2222
+offset_bottom = 647.0
+texture = ExtResource("2_osl0y")
+
+[node name="wheel" parent="." unique_id=856388403 instance=ExtResource("2_75rrl")]
+position = Vector2(320, 328.00003)
+scale = Vector2(5, 5)
+
+[node name="spin" type="Button" parent="." unique_id=57435757]
+offset_left = 765.0
+offset_top = 568.0
+offset_right = 1028.0
+offset_bottom = 643.0
+theme_override_fonts/font = SubResource("FontVariation_k28jf")
+theme_override_font_sizes/font_size = 48
+text = "SPIN"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1321978595]
+stream = ExtResource("4_osl0y")
+volume_db = 10.735
+panning_strength = 0.0
+
+[node name="ballslider" type="HSlider" parent="." unique_id=720068173]
+offset_left = 725.0
+offset_top = 110.0
+offset_right = 1024.0
+offset_bottom = 126.0
+min_value = 1.0
+max_value = 11.0
+value = 1.0
+
+[node name="1" type="Label" parent="ballslider" unique_id=1200487193]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 8.0
+offset_right = 14.0
+offset_bottom = 31.0
+theme_override_fonts/font = SubResource("FontVariation_4u2bv")
+text = "1"
+
+[node name="2" type="Label" parent="ballslider" unique_id=1960741684]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 8.0
+offset_right = 42.0
+offset_bottom = 31.0
+text = "2"
+
+[node name="3" type="Label" parent="ballslider" unique_id=110455708]
+layout_mode = 0
+offset_left = 59.0
+offset_top = 8.0
+offset_right = 69.0
+offset_bottom = 31.0
+text = "3"
+
+[node name="4" type="Label" parent="ballslider" unique_id=1011110947]
+layout_mode = 0
+offset_left = 87.0
+offset_top = 8.0
+offset_right = 97.0
+offset_bottom = 31.0
+text = "4"
+
+[node name="5" type="Label" parent="ballslider" unique_id=1903031597]
+layout_mode = 0
+offset_left = 116.0
+offset_top = 8.0
+offset_right = 126.0
+offset_bottom = 31.0
+text = "5"
+
+[node name="6" type="Label" parent="ballslider" unique_id=1185269313]
+layout_mode = 0
+offset_left = 144.0
+offset_top = 8.0
+offset_right = 154.0
+offset_bottom = 31.0
+text = "6"
+
+[node name="7" type="Label" parent="ballslider" unique_id=377612]
+layout_mode = 0
+offset_left = 172.0
+offset_top = 8.0
+offset_right = 182.0
+offset_bottom = 31.0
+text = "7"
+
+[node name="8" type="Label" parent="ballslider" unique_id=462681094]
+layout_mode = 0
+offset_left = 201.0
+offset_top = 8.0
+offset_right = 211.0
+offset_bottom = 31.0
+text = "8"
+
+[node name="9" type="Label" parent="ballslider" unique_id=238924599]
+layout_mode = 0
+offset_left = 230.0
+offset_top = 8.0
+offset_right = 240.0
+offset_bottom = 31.0
+text = "9"
+
+[node name="10" type="Label" parent="ballslider" unique_id=211334508]
+layout_mode = 0
+offset_left = 253.0
+offset_top = 8.0
+offset_right = 272.0
+offset_bottom = 31.0
+text = "10"
+
+[node name="11" type="Label" parent="ballslider" unique_id=171839873]
+layout_mode = 0
+offset_left = 284.0
+offset_top = 8.0
+offset_right = 303.0
+offset_bottom = 31.0
+text = "11"
+
+[node name="Label" type="Label" parent="ballslider" unique_id=814297004]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -62.5
+offset_top = -21.0
+offset_right = 62.5
+offset_bottom = 2.0
+grow_horizontal = 2
+theme_override_fonts/font = SubResource("FontVariation_o3id3")
+text = "Number of Balls"
+
+[node name="bet_amt_slider" type="HSlider" parent="." unique_id=1494998341]
+offset_left = 725.0
+offset_top = 222.0
+offset_right = 1028.0
+offset_bottom = 238.0
+min_value = 10.0
+max_value = 111.0
+value = 10.0
+
+[node name="Label" type="Label" parent="bet_amt_slider" unique_id=1971364963]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -46.5
+offset_top = -18.0
+offset_right = 46.5
+offset_bottom = 5.0
+grow_horizontal = 2
+theme_override_fonts/font = SubResource("FontVariation_4l2rw")
+text = "Bet Amount (per ball)"
+
+[node name="Label2" type="Label" parent="bet_amt_slider" unique_id=2123333551]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -14.0
+offset_top = 8.0
+offset_right = 14.0
+offset_bottom = 31.0
+grow_horizontal = 2
+text = "£10"
+
+[node name="bet_type" type="CheckButton" parent="." unique_id=386021618]
+offset_left = 852.0
+offset_top = 344.0
+offset_right = 896.0
+offset_bottom = 377.0
+scale = Vector2(2, 2)
+theme_override_icons/checked = SubResource("CanvasTexture_ias0g")
+theme_override_icons/unchecked = SubResource("CanvasTexture_rbcxj")
+keep_pressed_outside = true
+
+[node name="colour_bet" type="ColorRect" parent="." unique_id=1675818779]
+offset_left = 724.0
+offset_top = 403.0
+offset_right = 1078.0
+offset_bottom = 555.0
+color = Color(0.1, 0.1, 0.1, 0.5411765)
+
+[node name="colour" type="Label" parent="colour_bet" unique_id=1832912019]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -40.5
+offset_top = 14.0
+offset_right = 40.5
+offset_bottom = 37.0
+grow_horizontal = 2
+theme_override_fonts/font = SubResource("FontVariation_ungyi")
+text = "Colour bet"
+
+[node name="HSlider" type="HSlider" parent="colour_bet" unique_id=1254642682]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -68.5
+offset_top = -8.0
+offset_right = 68.5
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+max_value = 2.0
+
+[node name="Label" type="Label" parent="colour_bet/HSlider" unique_id=1935628160]
+layout_mode = 0
+offset_left = -3.0
+offset_top = 13.0
+offset_right = 37.0
+offset_bottom = 36.0
+theme_override_fonts/font = SubResource("FontVariation_tu8j1")
+text = "RED"
+
+[node name="Label2" type="Label" parent="colour_bet/HSlider" unique_id=1299812827]
+layout_mode = 0
+offset_left = 99.0
+offset_top = 13.0
+offset_right = 152.0
+offset_bottom = 36.0
+theme_override_fonts/font = SubResource("FontVariation_pfd1l")
+text = "GREEN"
+
+[node name="Label3" type="Label" parent="colour_bet/HSlider" unique_id=77642958]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 13.0
+offset_right = 90.0
+offset_bottom = 36.0
+theme_override_fonts/font = SubResource("FontVariation_am0fo")
+text = "BLACK"
+
+[node name="number_bet" type="ColorRect" parent="." unique_id=280004494]
+visible = false
+offset_left = 724.0
+offset_top = 403.0
+offset_right = 1078.0
+offset_bottom = 555.0
+color = Color(0.1, 0.1, 0.1, 0.5411765)
+
+[node name="number" type="Label" parent="number_bet" unique_id=1737782254]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -40.5
+offset_top = 14.0
+offset_right = 40.5
+offset_bottom = 37.0
+grow_horizontal = 2
+text = "number bet"
+
+[node name="number_bet_slider" type="HSlider" parent="number_bet" unique_id=622466226]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -169.0
+offset_top = -8.0
+offset_right = 172.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 2
+max_value = 36.0
+
+[node name="Label" type="Label" parent="number_bet/number_bet_slider" unique_id=1205597497]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -5.0
+offset_top = 11.0
+offset_right = 5.0
+offset_bottom = 34.0
+grow_horizontal = 2
+text = "0"
+
+[node name="results" parent="." unique_id=815933542 instance=ExtResource("7_ias0g")]
+visible = false
+
+[node name="not_enough" type="Label" parent="." unique_id=2140979213]
+offset_left = 384.0
+offset_top = 533.0
+offset_right = 796.0
+offset_bottom = 582.0
+theme_override_colors/font_color = Color(11.215399, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0.29411766, 0, 0, 0.56078434)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 9
+theme_override_constants/shadow_outline_size = 3
+theme_override_font_sizes/font_size = 35
+text = "NOT ENOUGH BALANCE!"
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=483444213]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 628.0
+offset_top = 9.0
+offset_right = 889.0
+offset_bottom = 58.0
+grow_horizontal = 2
+color = Color(0, 0.27450982, 0, 1)
+
+[node name="money" type="Label" parent="ColorRect" unique_id=1966616112]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 61.5
+offset_top = -19.5
+offset_right = 125.5
+offset_bottom = 19.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = SubResource("FontVariation_k41lo")
+theme_override_font_sizes/font_size = 28
+text = "£100"
+
+[node name="Label2" type="Label" parent="ColorRect" unique_id=969261908]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 5.0
+offset_top = -19.5
+offset_right = 119.0
+offset_bottom = 19.5
+grow_vertical = 2
+theme_override_fonts/font = SubResource("FontVariation_lyp21")
+theme_override_font_sizes/font_size = 28
+text = "Balance:"
+
+[connection signal="pressed" from="spin" to="." method="_on_spin_pressed"]
+[connection signal="value_changed" from="ballslider" to="." method="_on_ballslider_value_changed"]
+[connection signal="value_changed" from="bet_amt_slider" to="." method="_on_bet_amt_slider_value_changed"]
+[connection signal="toggled" from="bet_type" to="." method="_on_button_toggled"]
+[connection signal="value_changed" from="colour_bet/HSlider" to="." method="_on_colour_bet_slider_value_changed"]
+[connection signal="value_changed" from="number_bet/number_bet_slider" to="." method="_on_number_bet_slider_value_changed"]

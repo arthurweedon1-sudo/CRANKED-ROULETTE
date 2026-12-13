@@ -1,0 +1,259 @@
+[gd_scene format=3 uid="uid://bap1kjko2dpt7"]
+
+[ext_resource type="Script" uid="uid://dop1uqenvfeuu" path="res://scripts/room.gd" id="1_14vil"]
+[ext_resource type="Texture2D" uid="uid://ceek7ee4mnicr" path="res://assets/Sprite-0002.png" id="1_ffxv4"]
+[ext_resource type="Texture2D" uid="uid://rl4sp0vec2e3" path="res://assets/room.png" id="2_14vil"]
+[ext_resource type="PackedScene" uid="uid://b31ecuopmavsk" path="res://scenes/player.tscn" id="3_85yof"]
+[ext_resource type="FontFile" uid="uid://ca1tpogrv5ts4" path="res://assets/PixeloidSans.ttf" id="4_jxe34"]
+[ext_resource type="Texture2D" uid="uid://c4m0ufaylu55c" path="res://assets/crankometer.png" id="6_jn645"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tu8j1"]
+size = Vector2(1014, 117)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_14vil"]
+size = Vector2(31.32965, 649.66736)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pfd1l"]
+size = Vector2(1281, 9)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0usb0"]
+size = Vector2(27.5, 673.4965)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k41lo"]
+size = Vector2(182, 20)
+
+[sub_resource type="FontVariation" id="FontVariation_5vhui"]
+base_font = ExtResource("4_jxe34")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ungyi"]
+size = Vector2(286, 212)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5vhui"]
+size = Vector2(342, 202.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_am0fo"]
+size = Vector2(206, 93.5)
+
+[sub_resource type="FontVariation" id="FontVariation_0usb0"]
+base_font = ExtResource("4_jxe34")
+
+[sub_resource type="Theme" id="Theme_k41lo"]
+
+[sub_resource type="FontVariation" id="FontVariation_br8a5"]
+base_font = ExtResource("4_jxe34")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qvc4m"]
+atlas = ExtResource("6_jn645")
+region = Rect2(0, 0, 8, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7dqbv"]
+atlas = ExtResource("6_jn645")
+region = Rect2(8, 0, 8, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ybpoa"]
+atlas = ExtResource("6_jn645")
+region = Rect2(16, 0, 8, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qtoah"]
+atlas = ExtResource("6_jn645")
+region = Rect2(24, 0, 8, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eom3m"]
+atlas = ExtResource("6_jn645")
+region = Rect2(32, 0, 8, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tk5fv"]
+atlas = ExtResource("6_jn645")
+region = Rect2(40, 0, 8, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w68ji"]
+atlas = ExtResource("6_jn645")
+region = Rect2(48, 0, 8, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_23wr2"]
+atlas = ExtResource("6_jn645")
+region = Rect2(56, 0, 8, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3j2fx"]
+atlas = ExtResource("6_jn645")
+region = Rect2(64, 0, 8, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dynfe"]
+atlas = ExtResource("6_jn645")
+region = Rect2(72, 0, 8, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vfrn5"]
+atlas = ExtResource("6_jn645")
+region = Rect2(80, 0, 8, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jxwrd"]
+atlas = ExtResource("6_jn645")
+region = Rect2(96, 0, 8, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_k41lo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qvc4m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7dqbv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ybpoa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qtoah")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eom3m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tk5fv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w68ji")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_23wr2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3j2fx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dynfe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vfrn5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jxwrd")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=744611368]
+script = ExtResource("1_14vil")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1621461474]
+offset_left = -59.0
+offset_top = 12.0
+offset_right = 1211.0
+offset_bottom = 647.0
+texture = ExtResource("2_14vil")
+
+[node name="walls" type="StaticBody2D" parent="." unique_id=230439941]
+visible = false
+
+[node name="backwall" type="CollisionShape2D" parent="walls" unique_id=1610516764]
+position = Vector2(575, 70.5)
+shape = SubResource("RectangleShape2D_tu8j1")
+
+[node name="leftwall" type="CollisionShape2D" parent="walls" unique_id=740429720]
+position = Vector2(17.596203, 332.60046)
+rotation = 0.19306515
+shape = SubResource("RectangleShape2D_14vil")
+
+[node name="bottom" type="CollisionShape2D" parent="walls" unique_id=1117450647]
+position = Vector2(580.5, 662.5)
+shape = SubResource("RectangleShape2D_pfd1l")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="walls" unique_id=665353239]
+position = Vector2(1136.4161, 338.55176)
+rotation = -0.18667129
+shape = SubResource("RectangleShape2D_0usb0")
+
+[node name="table" type="StaticBody2D" parent="." unique_id=587971207]
+position = Vector2(21, 203)
+
+[node name="TextureRect" type="TextureRect" parent="table" unique_id=1155102621]
+offset_left = 850.0
+offset_top = 93.0
+offset_right = 1033.0
+offset_bottom = 276.0
+texture = ExtResource("1_ffxv4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="table" unique_id=546320568]
+position = Vector2(941, 103)
+shape = SubResource("RectangleShape2D_k41lo")
+
+[node name="Label" type="Label" parent="table" unique_id=643103609]
+offset_left = 886.0
+offset_top = 65.0
+offset_right = 991.0
+offset_bottom = 88.0
+theme_override_fonts/font = SubResource("FontVariation_5vhui")
+text = "[F] to interact"
+
+[node name="interact area table" type="Area2D" parent="." unique_id=83269298]
+position = Vector2(964, 385)
+
+[node name="interact area table" type="CollisionShape2D" parent="interact area table" unique_id=577979640]
+position = Vector2(-7, -52)
+shape = SubResource("RectangleShape2D_ungyi")
+
+[node name="interact area shop" type="Area2D" parent="." unique_id=67536677]
+position = Vector2(963.99994, 385)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="interact area shop" unique_id=495008651]
+position = Vector2(-648.99994, -248.25)
+shape = SubResource("RectangleShape2D_5vhui")
+
+[node name="shop" type="StaticBody2D" parent="." unique_id=1441808576]
+position = Vector2(963.99994, 385)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="shop" unique_id=579867485]
+position = Vector2(-666.99994, -279.75)
+shape = SubResource("RectangleShape2D_am0fo")
+
+[node name="Label" type="Label" parent="shop" unique_id=486881673]
+offset_left = -734.99994
+offset_top = -345.0
+offset_right = -694.99994
+offset_bottom = -322.0
+theme_override_fonts/font = SubResource("FontVariation_0usb0")
+text = "[F] to interact"
+
+[node name="player" parent="." unique_id=1499876253 instance=ExtResource("3_85yof")]
+position = Vector2(432, 219)
+scale = Vector2(5.3, 5.3)
+
+[node name="balance" type="ColorRect" parent="." unique_id=1220074114]
+offset_left = 940.0
+offset_top = 25.0
+offset_right = 1054.0
+offset_bottom = 73.0
+theme = SubResource("Theme_k41lo")
+color = Color(0, 0.44313726, 0, 0.7019608)
+
+[node name="Label" type="Label" parent="balance" unique_id=448942857]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = SubResource("FontVariation_br8a5")
+theme_override_font_sizes/font_size = 24
+text = "£100"
+
+[node name="crankometer" type="AnimatedSprite2D" parent="." unique_id=1686991583]
+position = Vector2(105, 135)
+scale = Vector2(8.375, 8.375)
+sprite_frames = SubResource("SpriteFrames_k41lo")
+frame = 8
+frame_progress = 0.93015313
+
+[connection signal="child_entered_tree" from="." to="." method="_on_child_entered_tree"]
+[connection signal="body_entered" from="interact area table" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="interact area table" to="." method="_on_interact_areas_body_exited"]
+[connection signal="body_entered" from="interact area shop" to="." method="_on_interact_area_shop_body_entered"]
+[connection signal="body_exited" from="interact area shop" to="." method="_on_interact_area_shop_body_exited"]

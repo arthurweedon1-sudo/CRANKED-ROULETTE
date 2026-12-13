@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://sms3i25roreg"]
+
+[ext_resource type="Script" uid="uid://dbv08a30vs1la" path="res://end_screen.gd" id="1_rlylc"]
+[ext_resource type="Texture2D" uid="uid://cg6i7r2tu4nq6" path="res://assets/end screen.png" id="2_k0vnd"]
+[ext_resource type="FontFile" uid="uid://byqjnoi7wvlju" path="res://assets/PixeloidSans-Bold.ttf" id="3_fkebu"]
+
+[sub_resource type="FontVariation" id="FontVariation_k41lo"]
+base_font = ExtResource("3_fkebu")
+
+[node name="Node2D" type="Node2D" unique_id=1270660961]
+script = ExtResource("1_rlylc")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=350336711]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 1.0
+offset_top = -1.0
+offset_right = 1153.0
+offset_bottom = 647.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+texture = ExtResource("2_k0vnd")
+
+[node name="Button" type="Button" parent="." unique_id=292364250]
+offset_right = 111.0
+offset_bottom = 42.0
+theme_override_fonts/font = SubResource("FontVariation_k41lo")
+theme_override_font_sizes/font_size = 21
+text = "RETURN"
+
+[connection signal="pressed" from="Button" to="." method="_on_return_pressed"]

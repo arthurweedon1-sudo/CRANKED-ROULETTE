@@ -1,0 +1,692 @@
+[gd_scene format=3 uid="uid://dqpsqxr18ydts"]
+
+[ext_resource type="Script" uid="uid://cf3nsprkejcln" path="res://scripts/options.gd" id="1_yjkok"]
+[ext_resource type="Texture2D" uid="uid://dnw7tw0bbwbhj" path="res://assets/bg.png" id="2_2iy26"]
+[ext_resource type="Script" uid="uid://cf8o2vc0u6cha" path="res://scripts/music_vol.gd" id="3_2iy26"]
+[ext_resource type="FontFile" uid="uid://byqjnoi7wvlju" path="res://assets/PixeloidSans-Bold.ttf" id="3_e6vpq"]
+[ext_resource type="Script" uid="uid://qfbn2lasej2r" path="res://scripts/SFX_vol.gd" id="4_kv8mn"]
+[ext_resource type="FontFile" uid="uid://ca1tpogrv5ts4" path="res://assets/PixeloidSans.ttf" id="4_o7i7e"]
+[ext_resource type="Script" uid="uid://cx0a2g6ais6ts" path="res://scripts/master_vol.gd" id="7_o7i7e"]
+
+[sub_resource type="FontVariation" id="FontVariation_5a6dn"]
+base_font = ExtResource("3_e6vpq")
+
+[sub_resource type="FontVariation" id="FontVariation_km7eu"]
+base_font = ExtResource("4_o7i7e")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k41lo"]
+bg_color = Color(0.071012296, 0.31959373, 0, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kv8mn"]
+bg_color = Color(0.014213201, 0.12817469, 6.016344e-09, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1sggn"]
+bg_color = Color(0, 0.19606715, 0, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_kv8mn"]
+thickness = 10
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_e6vpq"]
+color = Color(0.4392157, 0, 0, 1)
+thickness = 10
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_2iy26"]
+color = Color(0.4392157, 0, 0, 1)
+thickness = 10
+
+[sub_resource type="FontVariation" id="FontVariation_oy07q"]
+base_font = ExtResource("4_o7i7e")
+
+[sub_resource type="FontVariation" id="FontVariation_c1qw6"]
+base_font = ExtResource("4_o7i7e")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2iy26"]
+bg_color = Color(0.27645087, 0.42341018, 0, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+expand_margin_left = 5.0
+expand_margin_right = 5.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_e6vpq"]
+bg_color = Color(0.11620657, 0.17122088, 0, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+expand_margin_left = 5.0
+expand_margin_right = 5.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o7i7e"]
+bg_color = Color(0.17799863, 0.25564173, 0, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+expand_margin_left = 5.0
+expand_margin_right = 5.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_01gnr"]
+bg_color = Color(0.46, 0, 0.08433337, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+expand_margin_left = 5.0
+expand_margin_right = 5.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uon5e"]
+bg_color = Color(0.1078943, 0, 0.007921531, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+expand_margin_left = 5.0
+expand_margin_right = 5.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_85aq5"]
+bg_color = Color(0.23142165, 0, 0.032219235, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+expand_margin_left = 5.0
+expand_margin_right = 5.0
+
+[node name="Control" type="Control" unique_id=866672946]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_yjkok")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=984783653]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("2_2iy26")
+
+[node name="Label" type="Label" parent="." unique_id=2054253781]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -52.0
+offset_right = 52.0
+offset_bottom = 68.0
+grow_horizontal = 2
+theme_override_fonts/font = SubResource("FontVariation_5a6dn")
+theme_override_font_sizes/font_size = 64
+text = "OPTIONS
+"
+
+[node name="Button" type="Button" parent="." unique_id=676573142]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 4.0
+offset_right = 289.0
+offset_bottom = 72.0
+theme_override_fonts/font = SubResource("FontVariation_km7eu")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_k41lo")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kv8mn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1sggn")
+text = "EXIT TO MAIN MENU"
+
+[node name="music volume" type="HSlider" parent="." unique_id=928420904]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 191.0
+offset_right = 500.0
+offset_bottom = 207.0
+theme_override_styles/slider = SubResource("StyleBoxLine_kv8mn")
+theme_override_styles/grabber_area = SubResource("StyleBoxLine_e6vpq")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxLine_2iy26")
+max_value = 1.1
+step = 0.1
+value = 1.0
+script = ExtResource("3_2iy26")
+
+[node name="vol labels" type="HBoxContainer" parent="music volume" unique_id=1889781451]
+layout_mode = 0
+offset_left = -1.0
+offset_top = 14.0
+offset_right = 39.0
+offset_bottom = 54.0
+theme_override_constants/separation = 33
+
+[node name="Label0" type="Label" parent="music volume/vol labels" unique_id=688094995]
+layout_mode = 2
+text = "0"
+
+[node name="Label" type="Label" parent="music volume/vol labels" unique_id=2128915659]
+layout_mode = 2
+text = "1"
+
+[node name="Label2" type="Label" parent="music volume/vol labels" unique_id=1965938346]
+layout_mode = 2
+text = "2"
+
+[node name="Label3" type="Label" parent="music volume/vol labels" unique_id=1349688906]
+layout_mode = 2
+text = "3"
+
+[node name="Label4" type="Label" parent="music volume/vol labels" unique_id=1829545717]
+layout_mode = 2
+text = "4"
+
+[node name="Label5" type="Label" parent="music volume/vol labels" unique_id=254722522]
+layout_mode = 2
+text = "5"
+
+[node name="Label6" type="Label" parent="music volume/vol labels" unique_id=188023413]
+layout_mode = 2
+text = "6"
+
+[node name="Label7" type="Label" parent="music volume/vol labels" unique_id=1916848481]
+layout_mode = 2
+text = "7"
+
+[node name="Label8" type="Label" parent="music volume/vol labels" unique_id=255798102]
+layout_mode = 2
+text = "8"
+
+[node name="Label9" type="Label" parent="music volume/vol labels" unique_id=932398526]
+layout_mode = 2
+text = "9"
+
+[node name="Label10" type="Label" parent="music volume/vol labels" unique_id=1677998426]
+layout_mode = 2
+text = "10"
+
+[node name="Label11" type="Label" parent="music volume/vol labels" unique_id=1012568793]
+layout_mode = 2
+text = "11"
+
+[node name="Label" type="Label" parent="music volume" unique_id=2055953815]
+layout_mode = 0
+offset_left = 201.0
+offset_top = -33.0
+offset_right = 241.0
+offset_bottom = -10.0
+theme_override_fonts/font = SubResource("FontVariation_oy07q")
+text = "Music Volume"
+
+[node name="sfx volume" type="HSlider" parent="." unique_id=1013577101]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 334.0
+offset_right = 500.0
+offset_bottom = 350.0
+theme_override_styles/slider = SubResource("StyleBoxLine_kv8mn")
+theme_override_styles/grabber_area = SubResource("StyleBoxLine_e6vpq")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxLine_2iy26")
+max_value = 1.1
+step = 0.1
+value = 1.0
+script = ExtResource("4_kv8mn")
+
+[node name="vol labels" type="HBoxContainer" parent="sfx volume" unique_id=569382422]
+layout_mode = 0
+offset_left = -1.0
+offset_top = 14.0
+offset_right = 39.0
+offset_bottom = 54.0
+theme_override_constants/separation = 33
+
+[node name="Label0" type="Label" parent="sfx volume/vol labels" unique_id=1895386834]
+layout_mode = 2
+text = "0"
+
+[node name="Label" type="Label" parent="sfx volume/vol labels" unique_id=1127867935]
+layout_mode = 2
+text = "1"
+
+[node name="Label2" type="Label" parent="sfx volume/vol labels" unique_id=1818728708]
+layout_mode = 2
+text = "2"
+
+[node name="Label3" type="Label" parent="sfx volume/vol labels" unique_id=643014052]
+layout_mode = 2
+text = "3"
+
+[node name="Label4" type="Label" parent="sfx volume/vol labels" unique_id=1667734369]
+layout_mode = 2
+text = "4"
+
+[node name="Label5" type="Label" parent="sfx volume/vol labels" unique_id=575198700]
+layout_mode = 2
+text = "5"
+
+[node name="Label6" type="Label" parent="sfx volume/vol labels" unique_id=1354548216]
+layout_mode = 2
+text = "6"
+
+[node name="Label7" type="Label" parent="sfx volume/vol labels" unique_id=2054429598]
+layout_mode = 2
+text = "7"
+
+[node name="Label8" type="Label" parent="sfx volume/vol labels" unique_id=1223598439]
+layout_mode = 2
+text = "8"
+
+[node name="Label9" type="Label" parent="sfx volume/vol labels" unique_id=1414212596]
+layout_mode = 2
+text = "9"
+
+[node name="Label10" type="Label" parent="sfx volume/vol labels" unique_id=239252975]
+layout_mode = 2
+text = "10"
+
+[node name="Label11" type="Label" parent="sfx volume/vol labels" unique_id=868385962]
+layout_mode = 2
+text = "11"
+
+[node name="Label" type="Label" parent="sfx volume" unique_id=191653818]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -45.5
+offset_top = -26.0
+offset_right = 45.5
+offset_bottom = -3.0
+grow_horizontal = 2
+theme_override_fonts/font = SubResource("FontVariation_c1qw6")
+text = "SFX Volume"
+
+[node name="master volume" type="HSlider" parent="." unique_id=182230555]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 475.0
+offset_right = 500.0
+offset_bottom = 491.0
+theme_override_styles/slider = SubResource("StyleBoxLine_kv8mn")
+theme_override_styles/grabber_area = SubResource("StyleBoxLine_e6vpq")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxLine_2iy26")
+max_value = 1.1
+step = 0.1
+value = 1.0
+script = ExtResource("7_o7i7e")
+
+[node name="vol labels" type="HBoxContainer" parent="master volume" unique_id=1790935197]
+layout_mode = 0
+offset_left = -1.0
+offset_top = 14.0
+offset_right = 39.0
+offset_bottom = 54.0
+theme_override_constants/separation = 33
+
+[node name="Label0" type="Label" parent="master volume/vol labels" unique_id=1781976098]
+layout_mode = 2
+text = "0"
+
+[node name="Label" type="Label" parent="master volume/vol labels" unique_id=348720986]
+layout_mode = 2
+text = "1"
+
+[node name="Label2" type="Label" parent="master volume/vol labels" unique_id=1862222787]
+layout_mode = 2
+text = "2"
+
+[node name="Label3" type="Label" parent="master volume/vol labels" unique_id=544486684]
+layout_mode = 2
+text = "3"
+
+[node name="Label4" type="Label" parent="master volume/vol labels" unique_id=1796159793]
+layout_mode = 2
+text = "4"
+
+[node name="Label5" type="Label" parent="master volume/vol labels" unique_id=325521817]
+layout_mode = 2
+text = "5"
+
+[node name="Label6" type="Label" parent="master volume/vol labels" unique_id=1273602311]
+layout_mode = 2
+text = "6"
+
+[node name="Label7" type="Label" parent="master volume/vol labels" unique_id=1171002749]
+layout_mode = 2
+text = "7"
+
+[node name="Label8" type="Label" parent="master volume/vol labels" unique_id=1054314326]
+layout_mode = 2
+text = "8"
+
+[node name="Label9" type="Label" parent="master volume/vol labels" unique_id=1919684134]
+layout_mode = 2
+text = "9"
+
+[node name="Label10" type="Label" parent="master volume/vol labels" unique_id=1776036310]
+layout_mode = 2
+text = "10"
+
+[node name="Label11" type="Label" parent="master volume/vol labels" unique_id=141659738]
+layout_mode = 2
+text = "11"
+
+[node name="Label" type="Label" parent="master volume" unique_id=1530779651]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -45.5
+offset_top = -26.0
+offset_right = 45.5
+offset_bottom = -3.0
+grow_horizontal = 2
+theme_override_fonts/font = SubResource("FontVariation_c1qw6")
+text = "Master Volume"
+
+[node name="brightness" type="HSlider" parent="." unique_id=1260092098]
+layout_mode = 0
+offset_left = 589.0
+offset_top = 191.0
+offset_right = 1079.0
+offset_bottom = 207.0
+theme_override_styles/slider = SubResource("StyleBoxLine_kv8mn")
+theme_override_styles/grabber_area = SubResource("StyleBoxLine_e6vpq")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxLine_2iy26")
+max_value = 1.1
+step = 0.1
+value = 0.5
+
+[node name="vol labels" type="HBoxContainer" parent="brightness" unique_id=1012830977]
+layout_mode = 0
+offset_left = -1.0
+offset_top = 14.0
+offset_right = 39.0
+offset_bottom = 54.0
+theme_override_constants/separation = 33
+
+[node name="Label0" type="Label" parent="brightness/vol labels" unique_id=1890304521]
+layout_mode = 2
+text = "0"
+
+[node name="Label" type="Label" parent="brightness/vol labels" unique_id=1144669530]
+layout_mode = 2
+text = "1"
+
+[node name="Label2" type="Label" parent="brightness/vol labels" unique_id=1001150553]
+layout_mode = 2
+text = "2"
+
+[node name="Label3" type="Label" parent="brightness/vol labels" unique_id=1555209780]
+layout_mode = 2
+text = "3"
+
+[node name="Label4" type="Label" parent="brightness/vol labels" unique_id=726374670]
+layout_mode = 2
+text = "4"
+
+[node name="Label5" type="Label" parent="brightness/vol labels" unique_id=1976552259]
+layout_mode = 2
+text = "5"
+
+[node name="Label6" type="Label" parent="brightness/vol labels" unique_id=434728146]
+layout_mode = 2
+text = "6"
+
+[node name="Label7" type="Label" parent="brightness/vol labels" unique_id=1674303121]
+layout_mode = 2
+text = "7"
+
+[node name="Label8" type="Label" parent="brightness/vol labels" unique_id=219590983]
+layout_mode = 2
+text = "8"
+
+[node name="Label9" type="Label" parent="brightness/vol labels" unique_id=261472908]
+layout_mode = 2
+text = "9"
+
+[node name="Label10" type="Label" parent="brightness/vol labels" unique_id=1843189739]
+layout_mode = 2
+text = "10"
+
+[node name="Label11" type="Label" parent="brightness/vol labels" unique_id=1306955278]
+layout_mode = 2
+text = "11"
+
+[node name="Label" type="Label" parent="brightness" unique_id=645372088]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -45.5
+offset_top = -26.0
+offset_right = 45.5
+offset_bottom = -3.0
+grow_horizontal = 2
+theme_override_fonts/font = SubResource("FontVariation_c1qw6")
+text = "Brightness"
+
+[node name="music warning" type="ColorRect" parent="." unique_id=168687110]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -228.5
+offset_top = -165.0
+offset_right = 228.5
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.07058824, 0.07058824, 0.07058824, 0.77254903)
+
+[node name="Label" type="Label" parent="music warning" unique_id=1923080465]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -81.875
+offset_right = 81.875
+offset_bottom = 59.5
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 33
+text = "WARNING!"
+
+[node name="Label2" type="Label" parent="music warning" unique_id=487184779]
+layout_mode = 0
+offset_left = 25.5
+offset_top = 49.5
+offset_right = 417.5
+offset_bottom = 132.5
+theme_override_font_sizes/font_size = 24
+text = "High volume can damage hearing.
+Do you wish to continue?"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="music warning" unique_id=2145777741]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -37.0
+offset_top = -72.5
+offset_right = 37.0
+offset_bottom = -32.5
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 12
+
+[node name="Button" type="Button" parent="music warning/HBoxContainer" unique_id=2051127249]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_2iy26")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_e6vpq")
+theme_override_styles/hover = SubResource("StyleBoxFlat_o7i7e")
+text = "YES"
+
+[node name="Button2" type="Button" parent="music warning/HBoxContainer" unique_id=2123578333]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_01gnr")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_uon5e")
+theme_override_styles/hover = SubResource("StyleBoxFlat_85aq5")
+text = "NO"
+
+[node name="sfx warning" type="ColorRect" parent="." unique_id=2063530386]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -228.5
+offset_top = -165.0
+offset_right = 228.5
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.07058824, 0.07058824, 0.07058824, 0.77254903)
+
+[node name="Label" type="Label" parent="sfx warning" unique_id=333243395]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -81.875
+offset_right = 81.875
+offset_bottom = 59.5
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 33
+text = "WARNING!"
+
+[node name="Label2" type="Label" parent="sfx warning" unique_id=943719375]
+layout_mode = 0
+offset_left = 25.5
+offset_top = 49.5
+offset_right = 417.5
+offset_bottom = 132.5
+theme_override_font_sizes/font_size = 24
+text = "High volume can damage hearing.
+Do you wish to continue?"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="sfx warning" unique_id=398890887]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -37.0
+offset_top = -72.5
+offset_right = 37.0
+offset_bottom = -32.5
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 12
+
+[node name="yes" type="Button" parent="sfx warning/HBoxContainer" unique_id=282441231]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_2iy26")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_e6vpq")
+theme_override_styles/hover = SubResource("StyleBoxFlat_o7i7e")
+text = "YES"
+
+[node name="no" type="Button" parent="sfx warning/HBoxContainer" unique_id=1128262079]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_01gnr")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_uon5e")
+theme_override_styles/hover = SubResource("StyleBoxFlat_85aq5")
+text = "NO"
+
+[node name="master warning" type="ColorRect" parent="." unique_id=186080023]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -228.5
+offset_top = -165.0
+offset_right = 228.5
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.07058824, 0.07058824, 0.07058824, 0.77254903)
+
+[node name="Label" type="Label" parent="master warning" unique_id=1420598012]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -81.875
+offset_right = 81.875
+offset_bottom = 59.5
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 33
+text = "WARNING!"
+
+[node name="Label2" type="Label" parent="master warning" unique_id=1316838629]
+layout_mode = 0
+offset_left = 25.5
+offset_top = 49.5
+offset_right = 417.5
+offset_bottom = 132.5
+theme_override_font_sizes/font_size = 24
+text = "High volume can damage hearing.
+Do you wish to continue?"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="master warning" unique_id=1397106848]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -37.0
+offset_top = -72.5
+offset_right = 37.0
+offset_bottom = -32.5
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 12
+
+[node name="yes" type="Button" parent="master warning/HBoxContainer" unique_id=1560580697]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_2iy26")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_e6vpq")
+theme_override_styles/hover = SubResource("StyleBoxFlat_o7i7e")
+text = "YES"
+
+[node name="no" type="Button" parent="master warning/HBoxContainer" unique_id=161809922]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_01gnr")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_uon5e")
+theme_override_styles/hover = SubResource("StyleBoxFlat_85aq5")
+text = "NO"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="drag_ended" from="music volume" to="music volume" method="_on_drag_ended"]
+[connection signal="value_changed" from="music volume" to="." method="_on_h_slider_value_changed"]
+[connection signal="value_changed" from="music volume" to="music volume" method="_on_value_changed"]
+[connection signal="value_changed" from="sfx volume" to="sfx volume" method="_on_value_changed"]
+[connection signal="value_changed" from="master volume" to="master volume" method="_on_master_volume_value_changed"]
+[connection signal="value_changed" from="brightness" to="." method="_on_brightness_value_changed"]
+[connection signal="pressed" from="music warning/HBoxContainer/Button" to="music volume" method="_on_yes_pressed"]
+[connection signal="pressed" from="music warning/HBoxContainer/Button2" to="." method="_on_no_pressed"]
+[connection signal="pressed" from="music warning/HBoxContainer/Button2" to="music volume" method="_on_no_pressed"]
+[connection signal="pressed" from="sfx warning/HBoxContainer/yes" to="sfx volume" method="_on_yes_pressed"]
+[connection signal="pressed" from="sfx warning/HBoxContainer/no" to="sfx volume" method="_on_no_pressed"]
+[connection signal="pressed" from="master warning/HBoxContainer/yes" to="master volume" method="_on_yes_pressed"]
+[connection signal="pressed" from="master warning/HBoxContainer/no" to="master volume" method="_on_no_pressed"]

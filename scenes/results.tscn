@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://da53owbnk57f6"]
+
+[ext_resource type="Script" uid="uid://bwb8nnhlqdrr1" path="res://scripts/results.gd" id="1_r4wmc"]
+[ext_resource type="Texture2D" uid="uid://dnw7tw0bbwbhj" path="res://assets/bg.png" id="2_s58my"]
+[ext_resource type="FontFile" uid="uid://ca1tpogrv5ts4" path="res://assets/PixeloidSans.ttf" id="3_s58my"]
+[ext_resource type="FontFile" uid="uid://byqjnoi7wvlju" path="res://assets/PixeloidSans-Bold.ttf" id="4_w6ibn"]
+
+[sub_resource type="FontVariation" id="FontVariation_fam3i"]
+base_font = ExtResource("3_s58my")
+
+[sub_resource type="FontVariation" id="FontVariation_olhja"]
+base_font = ExtResource("4_w6ibn")
+
+[sub_resource type="FontVariation" id="FontVariation_ias0g"]
+base_font = ExtResource("4_w6ibn")
+
+[node name="Node2D" type="Node2D" unique_id=815933542]
+script = ExtResource("1_r4wmc")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=381220224]
+offset_right = 1148.4445
+offset_bottom = 646.0
+texture = ExtResource("2_s58my")
+
+[node name="Button" type="Button" parent="." unique_id=807687723]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 995.0
+offset_top = 583.0
+offset_right = 1138.5
+offset_bottom = 638.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = SubResource("FontVariation_fam3i")
+theme_override_font_sizes/font_size = 24
+text = "TRY AGAIN"
+
+[node name="amt_bet_lbl" type="Label" parent="." unique_id=1251482209]
+offset_left = 9.0
+offset_top = 22.0
+offset_right = 296.0
+offset_bottom = 53.0
+theme_override_fonts/font = SubResource("FontVariation_olhja")
+theme_override_font_sizes/font_size = 64
+text = "Amount bet:"
+
+[node name="amt_won_lbl" type="Label" parent="." unique_id=1489556382]
+offset_left = 10.0
+offset_top = 175.0
+offset_right = 297.0
+offset_bottom = 220.0
+theme_override_fonts/font = SubResource("FontVariation_ias0g")
+theme_override_font_sizes/font_size = 64
+text = "Amount won:"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

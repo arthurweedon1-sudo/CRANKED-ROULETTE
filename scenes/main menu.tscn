@@ -1,0 +1,130 @@
+[gd_scene format=3 uid="uid://jf8q42ijinhd"]
+
+[ext_resource type="Script" uid="uid://boulfagvej0mf" path="res://scripts/main_menu.gd" id="1_5hgee"]
+[ext_resource type="Texture2D" uid="uid://dkdwqp5ham67w" path="res://assets/Sprite-0001.png" id="2_xsilq"]
+[ext_resource type="PackedScene" uid="uid://cwfw11oc4ib6o" path="res://scenes/music_player.tscn" id="3_12vek"]
+[ext_resource type="FontFile" uid="uid://byqjnoi7wvlju" path="res://assets/PixeloidSans-Bold.ttf" id="3_vsw8r"]
+
+[sub_resource type="FontVariation" id="FontVariation_nuypy"]
+base_font = ExtResource("3_vsw8r")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k41lo"]
+bg_color = Color(0.44436002, 0, 0, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5hgee"]
+bg_color = Color(0.07632904, 0, 0, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uqkwj"]
+bg_color = Color(0.2535866, 0, 0, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="FontVariation" id="FontVariation_60mk0"]
+base_font = ExtResource("3_vsw8r")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b52vq"]
+bg_color = Color(0.121825755, 0.121825755, 0.121825755, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xsilq"]
+bg_color = Color(0.01213294, 0.01213294, 0.01213294, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_12vek"]
+bg_color = Color(0.07529358, 0.07529358, 0.07529358, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="FontVariation" id="FontVariation_b6u08"]
+base_font = ExtResource("3_vsw8r")
+
+[sub_resource type="FontVariation" id="FontVariation_7uv28"]
+base_font = ExtResource("3_vsw8r")
+
+[node name="main menu" type="Control" unique_id=2043612540]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5hgee")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=520824631]
+layout_mode = 0
+offset_right = 1150.2222
+offset_bottom = 647.0
+texture = ExtResource("2_xsilq")
+
+[node name="VBoxContainer" type="HBoxContainer" parent="." unique_id=1271918163]
+custom_minimum_size = Vector2(0, -100)
+layout_mode = 0
+offset_left = 66.0
+offset_top = 437.0
+offset_right = 696.0
+offset_bottom = 509.0
+theme_override_constants/separation = 10
+
+[node name="play" type="Button" parent="VBoxContainer" unique_id=534036049]
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 2
+theme_override_fonts/font = SubResource("FontVariation_nuypy")
+theme_override_styles/normal = SubResource("StyleBoxFlat_k41lo")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5hgee")
+theme_override_styles/hover = SubResource("StyleBoxFlat_uqkwj")
+text = "Play game!"
+
+[node name="options" type="Button" parent="VBoxContainer" unique_id=195668890]
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 2
+theme_override_fonts/font = SubResource("FontVariation_60mk0")
+theme_override_styles/normal = SubResource("StyleBoxFlat_b52vq")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xsilq")
+theme_override_styles/hover = SubResource("StyleBoxFlat_12vek")
+text = "Options"
+
+[node name="credits" type="Button" parent="VBoxContainer" unique_id=1791851238]
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 2
+theme_override_fonts/font = SubResource("FontVariation_b6u08")
+theme_override_styles/normal = SubResource("StyleBoxFlat_k41lo")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5hgee")
+theme_override_styles/hover = SubResource("StyleBoxFlat_uqkwj")
+text = "Credits"
+
+[node name="quit" type="Button" parent="VBoxContainer" unique_id=1832489926]
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = SubResource("FontVariation_7uv28")
+theme_override_styles/normal = SubResource("StyleBoxFlat_b52vq")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xsilq")
+theme_override_styles/hover = SubResource("StyleBoxFlat_12vek")
+text = "Quit
+"
+
+[node name="Node2D" parent="." unique_id=509375612 instance=ExtResource("3_12vek")]
+
+[connection signal="pressed" from="VBoxContainer/play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="VBoxContainer/options" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="VBoxContainer/credits" to="." method="_on_credits_pressed"]
+[connection signal="pressed" from="VBoxContainer/quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="VBoxContainer/quit" to="." method="_on_options_pressed"]
